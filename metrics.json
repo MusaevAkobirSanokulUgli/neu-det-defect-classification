@@ -1,0 +1,145 @@
+{
+  "backbone": "convnext_small_tv",
+  "test_accuracy": 1.0,
+  "test_f1_macro": 1.0,
+  "train_time_s": 4643.040508747101,
+  "n_folds": 5,
+  "tta_views": 10,
+  "phase1_img_size": 224,
+  "phase2_img_size": 320,
+  "classification_report": {
+    "crazing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 30.0
+    },
+    "inclusion": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 30.0
+    },
+    "patches": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 30.0
+    },
+    "pitted_surface": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 30.0
+    },
+    "rolled-in_scale": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 30.0
+    },
+    "scratches": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 30.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 180.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 180.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      30,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      30,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      30,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      30,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      30,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      30
+    ]
+  ],
+  "class_names": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "config": {
+    "img_size_p1": 224,
+    "img_size_p2": 320,
+    "epochs_p1": 15,
+    "epochs_p2": 20,
+    "lr_p1": 0.0004,
+    "lr_p2": 8e-05,
+    "batch_p1": 32,
+    "batch_p2": 16,
+    "weight_decay": 0.05,
+    "label_smoothing": 0.1,
+    "class_weights": [
+      1.0,
+      2.0,
+      1.0,
+      2.0,
+      1.0,
+      1.0
+    ],
+    "cutmix_alpha": 1.0,
+    "mixup_alpha": 0.4,
+    "randaugment_n": 2,
+    "randaugment_m": 9,
+    "scheduler": "CosineAnnealingWarmRestarts",
+    "drop_path_rate": 0.3
+  }
+}
